@@ -1,0 +1,23 @@
+# Fictional IT help desk tickets for practice. None of this is real data.
+tickets = [
+    {"id": 1, "text": "I can't log in to my work laptop. It says my password has expired."},
+    {"id": 2, "text": "The printer on level 3 is offline and nobody can print."},
+    {"id": 3, "text": "Outlook keeps crashing every time I open an attachment."},
+    {"id": 4, "text": "I got an email asking me to confirm my bank details. It looks suspicious."},
+    {"id": 5, "text": "The VPN disconnects every few minutes when I work from home."},
+    {"id": 6, "text": "My mouse stopped working. I tried new batteries."},
+    {"id": 7, "text": "The whole office has no internet. Nobody can reach any website."},
+    {"id": 8, "text": "I need access to the shared finance folder for my new role."},
+    {"id": 9, "text": "Excel freezes when I open the monthly report spreadsheet."},
+    {"id": 10, "text": "My laptop screen is flickering and sometimes goes black."},
+    {"id": 11, "text": "I think I clicked a link in a strange email and now my computer is slow."},
+    {"id": 12, "text": "Can you install Zoom on my computer? I have a client meeting tomorrow."},
+    {"id": 13, "text": "The customer portal is showing an error and members can't log in."},
+    {"id": 14, "text": "I'm locked out of my account after typing my password wrong too many times."},
+    {"id": 15, "text": "Wi-Fi is very slow on level 2 in the afternoons."},
+    {"id": 16, "text": "My headset isn't picked up by Teams for calls."},
+    {"id": 17, "text": "The payroll system is down and payments are due today."},
+    {"id": 18, "text": "I need a second monitor for my desk."},
+    {"id": 19, "text": "Our shared drive is missing files that were there yesterday."},
+    {"id": 20, "text": "My phone can't receive work emails since the update last night."},
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "category": "Account Access",
+    "priority": "low",
+    "summary": "User cannot log in to work laptop due to expired password.",
+    "first_step": "Guide the user through resetting their password via the self-service portal or have IT reset it, then log in with the new credentials.",
+    "id": 1,
+    "text": "I can't log in to my work laptop. It says my password has expired."
+  },
+  {
+    "category": "Email",
+    "priority": "low",
+    "summary": "Outlook crashes whenever user opens an email attachment.",
+    "first_step": "Restart Outlook in safe mode (outlook.exe /safe) and try opening the attachment; if it works, disable add-ins and run Office Quick Repair.",
+    "id": 3,
+    "text": "Outlook keeps crashing every time I open an attachment."
+  },
+  {
+    "category": "Security",
+    "priority": "high",
+    "summary": "User received suspicious email requesting bank details, likely phishing attempt.",
+    "first_step": "Instruct user not to click links or reply, then report the email to security and quarantine it.",
+    "id": 4,
+    "text": "I got an email asking me to confirm my bank details. It looks suspicious."
+  },
+  {
+    "category": "Network",
+    "priority": "medium",
+    "summary": "User's VPN disconnects every few minutes while working from home.",
+    "first_step": "Check the user's home internet stability and Wi-Fi signal, then test the VPN over a wired connection or with the latest VPN client version.",
+    "id": 5,
+    "text": "The VPN disconnects every few minutes when I work from home."
+  },
+  {
+    "category": "Hardware",
+    "priority": "low",
+    "summary": "Wireless mouse not working despite new batteries; single user affected.",
+    "first_step": "Check that the USB receiver is plugged in firmly, try a different USB port, and re-pair the mouse if it is Bluetooth.",
+    "id": 6,
+    "text": "My mouse stopped working. I tried new batteries."
+  },
+  {
+    "category": "Network",
+    "priority": "high",
+    "summary": "Entire office has no internet access; no websites reachable for anyone.",
+    "first_step": "Check that the router/modem and main switch are powered on with normal link lights, then reboot them and verify the ISP connection status.",
+    "id": 7,
+    "text": "The whole office has no internet. Nobody can reach any website."
+  },
+  {
+    "category": "Account Access",
+    "priority": "low",
+    "summary": "User requests access to shared finance folder for new role.",
+    "first_step": "Verify the user's role change with their manager and confirm required approval for finance folder permissions.",
+    "id": 8,
+    "text": "I need access to the shared finance folder for my new role."
+  },
+  {
+    "category": "Software",
+    "priority": "low",
+    "summary": "Excel freezes when opening the monthly report spreadsheet.",
+    "first_step": "Open Excel in Safe Mode and try the file again; if it still freezes, check file size, add-ins, and links to external data.",
+    "id": 9,
+    "text": "Excel freezes when I open the monthly report spreadsheet."
+  },
+  {
+    "category": "Hardware",
+    "priority": "low",
+    "summary": "Laptop screen flickers and intermittently goes black.",
+    "first_step": "Connect the laptop to an external monitor to determine whether the issue is the screen or the graphics driver, and update the display driver.",
+    "id": 10,
+    "text": "My laptop screen is flickering and sometimes goes black."
+  },
+  {
+    "category": "Security",
+    "priority": "high",
+    "summary": "User clicked suspicious email link; computer now running slowly, possible malware infection.",
+    "first_step": "Disconnect the computer from the network (unplug Ethernet/turn off Wi-Fi), then have security scan it and report the phishing email.",
+    "id": 11,
+    "text": "I think I clicked a link in a strange email and now my computer is slow."
+  },
+  {
+    "category": "Software",
+    "priority": "medium",
+    "summary": "User requests Zoom installation before client meeting tomorrow.",
+    "first_step": "Confirm the user's device and OS, then deploy the approved Zoom client via the software management tool or remote session.",
+    "id": 12,
+    "text": "Can you install Zoom on my computer? I have a client meeting tomorrow."
+  },
+  {
+    "category": "Account Access",
+    "priority": "high",
+    "summary": "Customer portal error preventing members from logging in",
+    "first_step": "Check portal and authentication service status and review recent error logs or deployments to identify the cause of the login failure.",
+    "id": 13,
+    "text": "The customer portal is showing an error and members can't log in."
+  },
+  {
+    "category": "Account Access",
+    "priority": "low",
+    "summary": "User locked out after too many failed password attempts.",
+    "first_step": "Verify the user's identity, then unlock the account or send a password reset link.",
+    "id": 14,
+    "text": "I'm locked out of my account after typing my password wrong too many times."
+  },
+  {
+    "category": "Network",
+    "priority": "medium",
+    "summary": "Wi-Fi consistently slow on level 2 during afternoons",
+    "first_step": "Check access point load and bandwidth usage on level 2 during afternoon hours to identify congestion or interference.",
+    "id": 15,
+    "text": "Wi-Fi is very slow on level 2 in the afternoons."
+  },
+  {
+    "category": "Hardware",
+    "priority": "low",
+    "summary": "Headset not detected by Microsoft Teams for calls.",
+    "first_step": "Check the headset is selected under Teams Settings > Devices, and try reconnecting it or using a different USB port.",
+    "id": 16,
+    "text": "My headset isn't picked up by Teams for calls."
+  },
+  {
+    "category": "Software",
+    "priority": "high",
+    "summary": "Payroll system is down with payments due today; financial impact likely.",
+    "first_step": "Check payroll application and server status, review recent error logs or changes, and escalate to the system owner or vendor immediately.",
+    "id": 17,
+    "text": "The payroll system is down and payments are due today."
+  },
+  {
+    "category": "Hardware",
+    "priority": "low",
+    "summary": "User requests a second monitor for their desk.",
+    "first_step": "Confirm the user's desk setup, available ports, and manager approval, then check monitor inventory.",
+    "id": 18,
+    "text": "I need a second monitor for my desk."
+  },
+  {
+    "category": "Storage",
+    "priority": "medium",
+    "summary": "Shared drive files that existed yesterday are now missing.",
+    "first_step": "Check the shared drive's recycle bin or previous versions/backups to restore the files, and review recent access or deletion logs to see who or what removed them.",
+    "id": 19,
+    "text": "Our shared drive is missing files that were there yesterday."
+  },
+  {
+    "category": "Email",
+    "priority": "low",
+    "summary": "Phone stopped receiving work emails after last night's update.",
+    "first_step": "Remove and re-add the work email account on the phone, then check sync settings and connectivity.",
+    "id": 20,
+    "text": "My phone can't receive work emails since the update last night."
+  }
+]
